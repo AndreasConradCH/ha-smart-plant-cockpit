@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Smart Plant Cockpit",
+        "description": "Zero-YAML SQLite plant care cockpit with optional Gemini Vision AI identification, soil sensor linking, and pump control.",
+        "data": {
+          "gemini_api_key": "Google Gemini API Key (optional, for AI plant ID & doctor)",
+          "notify_service": "Notification Service (e.g. notify.mobile_app_phone)",
+          "notify_hour": "Daily watering reminder hour (0-23)",
+          "watering_jump_pct": "Auto-watering moisture jump threshold (%)",
+          "winter_factor": "Winter watering interval multiplier (Nov-Feb)",
+          "show_sidebar": "Show Plant Cockpit in sidebar"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Smart Plant Cockpit is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Smart Plant Cockpit Options",
+        "data": {
+          "gemini_api_key": "Google Gemini API Key (optional, for AI plant ID & doctor)",
+          "notify_service": "Notification Service (e.g. notify.mobile_app_phone)",
+          "notify_hour": "Daily watering reminder hour (0-23)",
+          "watering_jump_pct": "Auto-watering moisture jump threshold (%)",
+          "winter_factor": "Winter watering interval multiplier (Nov-Feb)",
+          "show_sidebar": "Show Plant Cockpit in sidebar"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Smart Plant Cockpit",
+        "description": "Zero-YAML SQLite Pflanzen-Cockpit mit optionaler KI-Pflanzenerkennung (Gemini Vision), Bodenfeuchte-Sensoren & Bewässerungsautomat.",
+        "data": {
+          "gemini_api_key": "Google Gemini API Key (optional, für KI-Erkennung & Pflanzendoktor)",
+          "notify_service": "Benachrichtigungs-Dienst (z. B. notify.mobile_app_cph2653)",
+          "notify_hour": "Uhrzeit tägliche Gieß-Erinnerung (0-23)",
+          "watering_jump_pct": "Auto-Gieß-Erkennung ab Feuchte-Sprung (%)",
+          "winter_factor": "Winter-Intervall-Faktor (Nov–Feb, z. B. 1.5)",
+          "show_sidebar": "Plant Cockpit in Seitenleiste anzeigen"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Smart Plant Cockpit ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Smart Plant Cockpit Optionen",
+        "data": {
+          "gemini_api_key": "Google Gemini API Key (optional, für KI-Erkennung & Pflanzendoktor)",
+          "notify_service": "Benachrichtigungs-Dienst (z. B. notify.mobile_app_cph2653)",
+          "notify_hour": "Uhrzeit tägliche Gieß-Erinnerung (0-23)",
+          "watering_jump_pct": "Auto-Gieß-Erkennung ab Feuchte-Sprung (%)",
+          "winter_factor": "Winter-Intervall-Faktor (Nov–Feb, z. B. 1.5)",
+          "show_sidebar": "Plant Cockpit in Seitenleiste anzeigen"
+        }
+      }
+    }
+  }
+}
