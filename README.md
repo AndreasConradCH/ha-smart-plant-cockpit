@@ -6,6 +6,10 @@
 
 ![Smart Plant Cockpit Dashboard](docs/screenshot_dashboard.jpg)
 
+### 📈 Plant Detail View, 90-Day Moisture Chart & Photo Gallery
+
+![Smart Plant Cockpit Detail View](docs/screenshot_detail.jpg)
+
 ---
 
 ## ✨ Key Features
